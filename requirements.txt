@@ -1,0 +1,4 @@
+# requirements text
+
+fastapi
+uvicorn
